@@ -1,0 +1,32 @@
+# Python environments
+.venv/
+venv/
+
+# Python generated files
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Streamlit secrets (never commit secrets)
+.streamlit/secrets.toml
+
+# Local prediction history
+prediction_history.csv
+
+# OS files
+.DS_Store
+
+# venv/
+# __pycache__/
+# *.pyc
+
+# models/*.pkl
+
+# .ipynb_checkpoints/
+
+# .streamlit/
+
+# .DS_Store
+
+# # Note: Agar tum chahte ho ki dusre log bina model train kiye app chala saken, to models/*.pkl ko
+# #  .gitignore se hata dena aur churn_model.pkl + features.pkl GitHub par upload kar dena.
